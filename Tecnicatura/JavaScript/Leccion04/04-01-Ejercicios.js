@@ -77,3 +77,28 @@ function calcularEstacion(mes) {
 
   return estacion;
 }
+
+# Tarea funcion mejorada
+function calcularEstacion(mes) {
+  if (mes < 1 || mes > 12) {
+    return "Mes inválido. Por favor ingresa un número del 1 al 12.";
+  }
+
+  const estaciones = {
+    Verano: [12, 1, 2],
+    Otoño: [3, 4, 5],
+    Invierno: [6, 7, 8],
+    Primavera: [9, 10, 11]
+  };
+
+  for (const [estacion, meses] of Object.entries(estaciones)) {
+    if (meses.includes(mes)) {
+      return estacion;
+    }
+  }
+}
+
+// Ejemplos de uso
+console.log(calcularEstacion(3));   // Otoño
+console.log(calcularEstacion(10));  // Primavera
+console.log(calcularEstacion(13));  // Mes inválido
