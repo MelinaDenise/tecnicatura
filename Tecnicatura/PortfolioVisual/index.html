@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Melina Gallo</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <div class="slide" style="background-image: url('1.png');"></div>
+  <div class="slide" style="background-image: url('2.png');"></div>
+  <div class="slide" style="background-image: url('3.png');"></div>
+  <div class="slide" style="background-image: url('4.png');"></div>
+  <div class="slide" style="background-image: url('5.png');"></div>
+  <div class="slide" style="background-image: url('6.png');"></div>
+
+  <div class="controls">
+    <button onclick="anterior()">◀</button>
+    <button onclick="siguiente()">▶</button>
+  </div>
+
+  <script>
+    let indice = 0;
+    const slides = document.querySelectorAll('.slide');
+
+    function mostrarSlide(i) {
+      slides.forEach(slide => slide.style.display = 'none');
+      slides[i].style.display = 'flex';
+    }
+
+    function siguiente() {
+      indice = (indice + 1) % slides.length;
+      mostrarSlide(indice);
+    }
+
+    function anterior() {
+      indice = (indice - 1 + slides.length) % slides.length;
+      mostrarSlide(indice);
+    }
+
+    // Mostrar el primer slide al cargar
+    mostrarSlide(indice);
+  </script>
+</body>
+</html>
