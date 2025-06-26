@@ -1,0 +1,67 @@
+Sintaxis similares entre Java y JavaScript
+
+Operadores simplificados/compuestos
++=
+-=
+*=
+/=
+%=
+**=
+
+Operadores Aritméticos
++
+-
+*
+/
+% // Residuo
+** // Exponente
+Operadores de Asignación
+
+=
+Los operadores simplificados también asignan
+
+Operadores de comparación (BOOLEAN)
+
+== Revisa el valor sin importar el tipo de dato
+=== Revisa el valor y el tipo de dato // A este operador se lo llama de igualdad estricta
+
+
+Documentar
+
+// Para una línea de comentario
+/**/ Para múltiples líneas de comentario
+
+Secuencias de escape
+
+\' Mostrar una comilla simple dentro de una cadena en una salida de información
+\'' Mostrar una comilla doble dentro de una cadena en la salida de información
+\\ Barra invertida, diagonal inversa, es para mostrar back slash
+\n Esto es un salto de línea
+\r Retorno
+\t Tabulación
+\b Retroceso
+\f Salto de página
+
+Operador de aumento
+
+++
+Ejemplo: Let z= ++a; // PreIncremento
+Ejemplo: z = a++; // PosIncremento
+
+Operador de decremento
+
+--
+
+Operador Distinto / Diferente (tipo BOOLEAN)
+!= Comprueba valores sin revisar el tipo
+!== Comprueba el valor y también el tipo
+
+Operadores relacionales (BOOLEAN)
+<
+>
+<=
+>=
+
+Operadores lógicos
+And -> && Doble aspersan
+Or ->

@@ -1,0 +1,42 @@
+# Ignorar carpetas del sistema
+../AppData/
+../Desktop/
+../Downloads/
+../Documents/
+../Music/
+../Pictures/
+../Videos/
+../OneDrive/
+../Saved Games/
+../Searches/
+../Favorites/
+../IntelGraphicsProfiles/
+../Links/
+
+# Ignorar archivos temporales y de usuario
+../*.log
+../*.exe
+../*.ini
+../*.dat
+../*.regtrans-ms
+../*.blf
+../*.LOG*
+
+../.config/
+../.vscode/
+../.gitconfig
+../.bash_history
+../.node_repl_history
+../.lesshst
+../.viminfo
+../.nbi/
+../.quokka/
+../ntuser.*
+
+# Ignorar carpetas con otros repositorios Git
+class-git/
+../TecnicaturaGit/
+Python/Leccion 3/
+
+# Otros archivos sueltos
+../vacio.txt
